@@ -1,0 +1,22 @@
+Components List for Arduino Nano Flight Controller
+
+1. Arduino Nano (ATmega328P)
+2. MPU6050 Gyroscope + Accelerometer Module
+3. FlySky IA6B Receiver (or any PPM-capable RX)
+4. 4x Brushless DC Motors (e.g., 2300KV)
+5. 4x ESCs (Electronic Speed Controller), e.g., HackerC 35A 4-in-1 ESC
+6. 1x LiPo Battery (3S or 4S)
+7. Power Distribution Board (optional)
+8. Propellers (CW and CCW matched)
+9. Frame (X-configuration quadcopter)
+10. Dupont wires / Soldered connections
+11. 5V power from ESC BEC to power Arduino + MPU6050
+12. Optional: LED for status indication
+
+    Required Software & Libraries
+
+- Arduino IDE
+- PPMReader Library by gschorcht
+- Servo.h (built-in){libraary}
+- Wire.h (built-in){Library}
+-MPU6050_light.h {library}
